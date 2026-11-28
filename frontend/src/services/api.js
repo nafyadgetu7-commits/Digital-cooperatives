@@ -1,7 +1,11 @@
 import axios from "axios";
 
+const API_BASE_URL =
+    process.env.REACT_APP_API_URL ||
+    "http://localhost:5000/api";
+
 const api = axios.create({
-    baseURL: "http://localhost:5000/api",
+    baseURL: API_BASE_URL,
     timeout: 30000
 });
 
@@ -100,7 +104,7 @@ api.interceptors.response.use(
 
             console.error(
                 "Make sure backend is running on:",
-                "http://localhost:5000"
+                "API_BASE_URL"
             );
         }
 

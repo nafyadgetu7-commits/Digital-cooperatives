@@ -22,7 +22,10 @@ const emptyForm = {
 // IMAGE BASE URL
 // ============================================================
 
-const IMAGE_BASE_URL = "http://localhost:5000";
+const IMAGE_BASE_URL = (
+    process.env.REACT_APP_API_URL ||
+    "http://localhost:5000/api"
+).replace(/\/api\/?$/, "");
 
 // ============================================================
 // SUPPLIER DASHBOARD

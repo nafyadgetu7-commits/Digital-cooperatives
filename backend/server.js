@@ -12388,6 +12388,13 @@ app.delete(
         }
     }
 );
+
+app.get('/', (req, res) => {
+    res.status(200).json({
+        success: true,
+        message: 'Digital Cooperative Management API is running'
+    });
+});
 // ============================================================
 // 404 HANDLER
 // ============================================================
