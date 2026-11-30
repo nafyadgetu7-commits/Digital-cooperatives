@@ -16,6 +16,7 @@ const JWT_SECRET =
     process.env.JWT_SECRET ||
     "digital_cooperative_secret_key";
 
+
 // ============================================================
 // CORS CONFIGURATION
 // ============================================================
@@ -23,7 +24,8 @@ const JWT_SECRET =
 const corsOptions = {
     origin: [
         "http://localhost:3000",
-        "http://127.0.0.1:3000"
+        "http://127.0.0.1:3000",
+        "https://digital-cooperatives-frontend.onrender.com"
     ],
 
     credentials: true,
@@ -47,6 +49,7 @@ const corsOptions = {
 };
 
 app.use(cors(corsOptions));
+
 
 // ============================================================
 // BODY PARSERS
